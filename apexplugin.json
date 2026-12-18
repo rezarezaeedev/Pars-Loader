@@ -19,7 +19,7 @@
     "url": "https://github.com/rezarezaeedev/Pars-Loader.git"
   },
   "oracle": {
-    "releases": ["19.0.0.0", "21.3.0.0", "23.0.0.0"],
+    "releases": ["19.0.0.0"],
     "apex": {
       "versions": ["24.2"],
       "plugin": {
