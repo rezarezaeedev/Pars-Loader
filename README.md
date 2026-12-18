@@ -4,12 +4,15 @@
 ![Plug-in Type](https://img.shields.io/badge/Type-Dynamic%20Action-blue?style=flat-square)
 ![License](https://img.shields.io/github/license/rezarezaeedev/Pars-Loader?style=flat-square)
 ![Release](https://img.shields.io/github/v/release/rezarezaeedev/Pars-Loader?style=flat-square)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Try%20on%20APEX-brightgreen?style=flat-square&logo=oracle)](https://oracleapex.com/ords/r/rezarezaee/demos/pars-loader-demo)
 
 **Pars-Loader** (`COM.PARTAK.PARS_LOADER`) is a lightweight, zero-dependency **Dynamic Action** loading plug-in for **Oracle APEX 24.2+**. It supports both zero-config global activation (Page 0 & Login Page) and granular per-page, per-region, or JavaScript API control—built to work reliably in offline and air-gapped enterprise environments.
 
 ---
 
 ## Preview
+
+> **Live Interactive Demo:** [Try Pars Loader on Oracle APEX](https://oracleapex.com/ords/r/rezarezaee/demos/pars-loader-demo)
 
 <img width="1923" height="879" alt="Pars-Loader Main Preview" src="https://github.com/user-attachments/assets/bc8c537e-b634-468e-aba9-9a43528335f4" />
 
@@ -162,7 +165,7 @@ ParsLoader.attachRegion('ORDERS_IR, SUMMARY_CARDS', { mode: 'region' });
 
 ## Compatibility
 
-- Tested on **Oracle APEX 24.2** (`24.2.20`)
+- Tested on **Oracle APEX 24.2** (`24.2.20`) and **Oracle APEX 26.2** (`26.2.2`)
 
 ## Author
 
